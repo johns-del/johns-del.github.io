@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yuyang Li · 李煜瑒</title>
+  <meta name="description" content="Yuyang Li is an AI undergraduate at Xiamen University working on generative models, efficient inference, and robot perception. Publications, patents, and honors.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body id="about">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <nav aria-label="Page sections">
+    <a href="#about" aria-current="location">About</a>
+    <a href="#education">Education</a>
+    <a href="#research">Research</a>
+    <a href="#awards">Awards</a>
+  </nav>
+  <button class="theme" aria-label="Switch to dark mode" title="Switch to dark mode" hidden>
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.3A9 9 0 0 1 9.7 3.4 8.9 8.9 0 1 0 20.6 14.3Z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+  </button>
+</header>
+<main id="main">
+  <div class="intro">
+    <h1>Yuyang Li <span lang="zh-CN">李煜瑒</span></h1>
+    <div class="avatar">
+      <img src="assets/avatar.png" width="220" height="220" alt="A smiling Squirtle looking up at a pink sky">
+      <svg aria-hidden="true" class="orbit" viewBox="0 0 300 300">
+        <path class="loop" d="M53 76C97 11 213 10 258 90c41 73 0 168-79 179C102 280 23 232 23 153c0-26 6-46 20-67"/>
+        <g class="spark"><path fill="#ffd36b" d="M255 35q-1 20-18 24 17 2 21 20 0-19 17-24-17-2-20-20Z"/>
+        <path fill="#aee9ff" d="M276 80q-1 10-10 13 9 0 12 10 0-10 9-13-10-1-11-10Z"/>
+        <path fill="#70dacc" d="M36 191q-1 15-16 21 16 1 20 16 1-16 14-21-14-1-18-16Z"/></g>
+      </svg>
+    </div>
+    <div class="bio">
+      <p>I’m an AI undergraduate at <a href="https://en.xmu.edu.cn/">Xiamen University</a>. My research spans generative models, efficient inference, and robot perception.</p>
+      <p>I plan to pursue graduate studies at <a href="https://www.sigs.tsinghua.edu.cn/en/">Tsinghua Shenzhen International Graduate School</a>.</p>
+    </div>
+    <span class="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 10c0 5-7.6 11.5-7.6 11.5S4.4 15 4.4 10a7.6 7.6 0 1 1 15.2 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Xiamen, China</span>
+  </div>
+  <section id="education">
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.4 8.7 12 3.6 22.6 8.7 12 14 1.4 8.7Z"/><path d="M5 10.6v5.7q6.8 5.2 14 0v-5.7M22.6 9v6"/></svg>Education</h2>
+    <div>
+      <div class="line"><h3><a class="school" href="https://informatics.xmu.edu.cn/en/">Xiamen University</a></h3><span class="dates">Sep 2023 – Present</span></div>
+      <p>B.Eng. in Artificial Intelligence, School of Informatics</p>
+      <p class="grades">GPA <b>3.86 / 4.00</b> <span></span> Overall rank <b>2 / 98</b></p>
+    </div>
+  </section>
+  <section id="research">
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.2C9.6 4.6 5.8 4 2 4.7v14c3.7-.9 7.8-.1 10 1.4 2.4-1.5 6.3-2.3 10-1.4v-14c-3.8-.7-7.6-.1-10 1.5Zm0 0v13.6M5.2 9q2.3 0 3.9.7m-3.9 3q2.3 0 3.9.7"/></svg>Publications</h2>
+    <article>
+      <div class="venue"><strong>AAAI 2027</strong> Accepted · Main Technical Track</div>
+      <h3 class="paper">CIRCE: Robust Concept Erasure Against Inference-Time Spatial Adapters</h3>
+      <p class="authors"><b>Yuyang Li</b><sup>*</sup>, Jie Li<sup>*</sup>, Chi Xie, Lei Tan, Jianxin Lin, Jiayi Ji</p>
+      <p class="note">* Equal contribution</p>
+      <div class="paper-actions">
+        <details>
+          <summary>Summary</summary>
+          <p>Even after a diffusion model learns to suppress a visual concept, a sketch or depth map can bring it back. CIRCE trains the model with spatial guidance active, so it can replace the target concept while preserving the layout of the scene.</p>
+        </details>
+        <details>
+          <summary>BibTeX</summary>
+          <div class="bib"><pre><code>@inproceedings{li2027circe,
+  title = {{CIRCE}: Robust Concept Erasure Against Inference-Time Spatial Adapters},
+  author = {Li, Yuyang and Li, Jie and Xie, Chi and Tan, Lei and Lin, Jianxin and Ji, Ji},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027},
+  note = {Accepted, Main Technical Track}
+}</code></pre><button class="copy" hidden>Copy BibTeX</button></div>
+        </details>
+      </div>
+    </article>
+  </section>
+  <section id="patents">
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 20.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5h12A1.5 1.5 0 0 1 18.5 5v3M7 8h7M7 12h3.5"/><circle cx="17.2" cy="14" r="4.1"/><path d="m14.2 17-1.1 5 4-2 3.7 2-1.1-4.7"/></svg>Patents</h2>
+    <div class="patents">
+      <article>
+        <h3><a href="https://patents.google.com/patent/CN120542579B/en">Detecting and Defending Against Multi-Sample Attacks on Large Language Models<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></h3>
+        <p>First inventor <span>·</span> Granted Oct 2025 <span>·</span> CN120542579B</p>
+      </article>
+      <article>
+        <h3><a href="https://patents.google.com/patent/CN122737962A/en">Handwritten Text Recognition with Selective Local Refinement Guided by Image–Text Responses<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></h3>
+        <p>Co-inventor <span>·</span> Published Sep 2026, under examination <span>·</span> CN122737962A</p>
+      </article>
+    </div>
+  </section>
+  <section id="awards">
+    <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v5C18 14 14 16 12 16s-6-2-6-7.5v-5ZM6 5.5H2C2 10 4 12 6.7 12M18 5.5h4c0 4.5-2 6.5-4.7 6.5M12 16v4.2m-5 .8h10"/></svg>Honors &amp; Awards</h2>
+    <div>
+      <ul class="honors">
+        <li><span><strong>National Scholarship</strong></span><time>2026</time></li>
+        <li><span>Merit Student, Xiamen University</span><time>2025</time></li>
+      </ul>
+      <h3 class="subheading">Competitions</h3>
+      <ul class="prizes">
+        <li><span><b>National Third Prize</b>, China College Student Service Outsourcing Innovation and Entrepreneurship Competition, AI Track</span><time>2026</time></li>
+        <li><span><b>Honorable Mention</b>, Mathematical Contest in Modeling (MCM)</span><time>2026</time></li>
+        <li><span><b>Provincial First Prize</b>, Huawei ICT Competition, Cloud Track</span><time>2026</time></li>
+        <li><span><b>National Second Prize</b>, Lanqiao Cup, Python Programming (Group A)</span><time>2025</time></li>
+        <li><span><b>Provincial Second Prize</b>, China Undergraduate Mathematical Contest in Modeling, Fujian</span><time>2025</time></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer><span>© Yuyang Li · 2026</span><a href="#about">Back to top <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14V2m-5 5 5-5 5 5"/></svg></a></footer>
+</body>
+</html>
