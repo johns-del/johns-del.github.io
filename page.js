@@ -10,7 +10,7 @@ theme.hidden = false;
 setMode('light');
 theme.addEventListener('click', () => setMode(root.dataset.mode === 'dark' ? 'light' : 'dark'));
 
-const links = [...document.querySelectorAll('nav a')];
+const links = [...document.querySelectorAll('header nav a')];
 const sections = links.map(link => document.querySelector(link.hash));
 function updateNav() {
   const end = window.scrollY + window.innerHeight >= root.scrollHeight - 3;
