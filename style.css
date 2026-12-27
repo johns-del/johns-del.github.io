@@ -81,7 +81,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--ice);padding:18
 li{align-items:baseline;line-height:1.54}
 li+li{margin-top:11px}
 .subheading{font:530 22px/1.2 var(--ser);margin:26px 0 12px}
-li b{font-weight:570}
+#awards strong{font-weight:750}
 footer{font-size:14px;border-top:1px solid var(--hair);padding:26px 0 52px;color:var(--dim)}
 footer a{gap:6px}
 footer svg{width:14px;height:14px}
