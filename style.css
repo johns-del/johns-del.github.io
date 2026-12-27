@@ -92,18 +92,42 @@ li{align-items:baseline;line-height:1.54}
 li+li{margin-top:11px}
 .subheading{font:530 22px/1.2 var(--ser);margin:26px 0 12px}
 #awards strong{font-weight:750}
-#awards{padding-bottom:clamp(54px,6vw,88px)}
+#awards{padding-bottom:clamp(16px,1.7vw,28px)}
 
 /* Keep the links in open sky above the painted cloud bank. */
 footer{
   position:relative;isolation:isolate;background:#5c5286;color:#fff6f3;
-  --peach:#ffd5b9;--focus:#fff0c5
+  --peach:#ffd5b9;--focus:#fff0c5;
+  --twilight:clamp(124px,12vw,188px);
+  --clouds:url('assets/dusk-clouds.webp');
+  --blush:#ffcfcdcc;--lilac:#c1b3f5b3;
+  padding-top:var(--twilight)
 }
 footer::before{
-  content:"";position:absolute;inset:0;z-index:-1;
-  background:url('assets/dusk-clouds.webp') center 35% / cover no-repeat
+  content:"";position:absolute;inset:var(--twilight) 0 0;z-index:-3;
+  background:var(--clouds) center 35% / cover no-repeat;
+  mask-image:linear-gradient(transparent,#000 56px)
 }
-[data-mode="dark"] footer{background:#352d54}
+/* Fade a distant cloud layer into the page before the footer links. */
+footer::after,.footer-inner::before{
+  content:"";position:absolute;inset:0 0 auto;z-index:-1;
+  height:calc(var(--twilight) + 52px)
+}
+.footer-inner::before{
+  z-index:-2;background:var(--clouds) 23% 87% / max(100%,840px) auto no-repeat;
+  transform:scaleX(-1);
+  mask-image:linear-gradient(transparent 5%,#0005 45%,transparent 96%)
+}
+footer::after{
+  background:
+    radial-gradient(ellipse 60% 58% at 85% 59%,var(--blush),transparent),
+    radial-gradient(ellipse 65% 60% at 15% 60%,var(--lilac),transparent),
+    var(--base);
+  mask-image:linear-gradient(#000,#000000f5 12%,#000c 32%,#0007 55%,#0002 78%,transparent)
+}
+[data-mode="dark"] footer{
+  background:#443d65;--blush:#93638559;--lilac:#65508e73
+}
 [data-mode="dark"] footer::before{filter:brightness(.76) saturate(.93)}
 .footer-inner{
   width:min(1100px,88%);margin:auto;min-height:clamp(485px,45vw,740px);
